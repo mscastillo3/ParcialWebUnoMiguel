@@ -35,12 +35,12 @@ export default function Home() {
         name: formData.name,
         description: formData.description,
         birthDate: formData.birthDate,
-        image: formData.image || 'https://via.placeholder.com/150' 
+        image: formData.image
       }),
     });
 
     if (response.ok) {
-      router.push('/');
+      router.push('/authors');
     } else {
       alert('Error al crear el autor');
     }
